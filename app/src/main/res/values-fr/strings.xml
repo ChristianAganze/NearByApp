@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">NearBy</string>
+    <string name="refresh">Actualiser</string>
+    <string name="category_all">Tous</string>
+    <string name="category_restaurant">Restaurant</string>
+    <string name="category_museum">Musée</string>
+    <string name="category_cafe">Café</string>
+    <string name="category_bar">Bar</string>
+    <string name="category_park">Parc</string>
+    <string name="no_places_found">Aucun lieu trouvé à proximité.</string>
+    <string name="error_location">Impossible de récupérer la position. Veuillez vérifier les permissions.</string>
+    <string name="unnamed_place">Lieu sans nom</string>
+    <string name="poi">Point d\'intérêt</string>
+</resources>

@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">NearBy</string>
+    <string name="refresh">Refresh</string>
+    <string name="category_all">All</string>
+    <string name="category_restaurant">Restaurant</string>
+    <string name="category_museum">Museum</string>
+    <string name="category_cafe">Cafe</string>
+    <string name="category_bar">Bar</string>
+    <string name="category_park">Park</string>
+    <string name="no_places_found">No places found nearby.</string>
+    <string name="error_location">Could not retrieve location. Please check permissions.</string>
+    <string name="unnamed_place">Unnamed Place</string>
+    <string name="poi">POI</string>
+</resources>
